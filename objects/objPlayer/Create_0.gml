@@ -1,2 +1,2 @@
-velocidade = 3
+velocidade = 4
 global.pontos = 0 
